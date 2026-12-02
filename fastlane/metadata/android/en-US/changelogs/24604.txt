@@ -1,0 +1,1 @@
+Updates the libraries the app is built on, and undoes the 2.46.3 change to double-tapping a photo, which was not needed.
